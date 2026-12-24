@@ -37,18 +37,25 @@ My data science background also gives me an interest in machine learning, graph 
 - **AI integration:** MCP, developer automation and connecting AI tools to existing applications
 - **Data science:** Machine learning, text classification and graph community detection
 
-## Selected projects
+## Featured projects
+
+| Project | Engineering highlights | Stack |
+| :--- | :--- | :--- |
+| **[DocuMind AI](https://github.com/pranavsngh36/documind-ai)** | Document Q&A with page-level evidence, configurable vector/keyword/hybrid retrieval, and a reproducible RAG evaluation harness. Held-out MRR@5 improved from **0.8333 to 0.8750** on a synthetic benchmark; public showcase is read-only, while the full application runs locally. | Python, FastAPI, Next.js, TypeScript, PostgreSQL/pgvector, Redis, Docker |
+| **[DevPulse](https://github.com/pranavsngh36/devpulse)** | Deterministic, repository-aware engineering task planner with scheduled GitHub issues, six analysis signals, CI, and reviewed Java token-bucket and PR-template improvements. No paid model API or artificial contribution generation. | Python, GitHub Actions, Java |
+| **[Developer Portfolio](https://github.com/pranavsngh36/pranav-portfolio)** | Responsive engineering portfolio with project case studies, blog, interactive algorithm demos, public GitHub activity visualization, digital business card, and privacy-conscious opt-in analytics. | Next.js, React, TypeScript, Tailwind CSS |
+
+## Other machine learning projects
 
 | Repository | Focus |
 | :--- | :--- |
 | [Graph Community Detection](https://github.com/pranavsngh36/Graph_Community_Detection) | Graph analytics and community detection |
 | [Text Categorisation Model](https://github.com/pranavsngh36/Text_Categorisation_Model) | Machine learning for text classification |
 | [FeedForward Text MLP](https://github.com/pranavsngh36/FeedForward_Text_MLP) | Feed-forward neural networks and text modelling |
-| [Portfolio Website](https://github.com/pranavsngh36/portfolio_website) | TypeScript portfolio project |
 
-## Next up
+## Current focus
 
-I'm planning hands-on projects in enterprise MCP integration, secure API design and distributed systems. The goal is to document practical engineering decisions with reproducible examples, tests and clear READMEs.
+Building and evaluating practical AI-enabled software, improving secure full-stack architectures, and documenting engineering decisions with reproducible tests, evidence and clear project READMEs.
 
 ## GitHub activity
 
